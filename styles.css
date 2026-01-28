@@ -1,0 +1,124 @@
+/* Paleta de Cores:
+   - Rosa principal (escuro e elegante): #D8A7B1
+   - Rosa suave (fundo): #F8E8EE
+   - Cor do texto (cinza escuro para suavidade): #4B4453
+   - Cor de destaque (para links ou detalhes): #B08894
+*/
+
+/* Fonte geral e configurações do corpo */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #F8E8EE; /* Rosa bem suave no fundo */
+    color: #4B4453; /* Cinza escuro para o texto */
+}
+
+/* Container principal para centralizar o conteúdo */
+.main {
+    width: 80%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #D8A7B1; /* Rosa principal */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 4px solid #B08894; /* Detalhe com tom mais escuro */
+}
+
+header h1 {
+    font-family: 'Garamond', 'Times New Roman', serif; /* Fonte clássica e elegante */
+    font-size: 2.5em;
+    margin: 0;
+    letter-spacing: 1.5px;
+}
+header h2 {
+    font-size: 1.5em;
+    margin-top: 10px;
+    color: #fff9fb; /* Detalhe com tom mais escuro */;
+}
+
+header p {
+    font-size: 1.1em;
+    margin-top: 5px;
+}
+
+/* Seções da página */
+.section {
+    padding: 40px 0;
+    border-bottom: 1px solid #E0C2CC; /* Linha divisória suave */
+}
+
+.section:last-child {
+    border-bottom: none;
+}
+
+.section h2 {
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #B08894;
+}
+
+/* Galeria de produtos (exemplo) */
+.product-gallery {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product-item {
+    background-color: #ffffff;
+    border: 1px solid #E0C2CC;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    width: 30%;
+    text-align: center;
+    padding: 15px;
+}
+
+.product-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.product-item h3 {
+    font-size: 1.2em;
+    margin: 15px 0 10px;
+}
+
+/* Botões */
+.cta-button {
+    display: inline-block;
+    background-color: #D8A7B1;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px; /* Bordas arredondadas para um toque suave */
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 20px;
+}
+
+.cta-button:hover {
+    background-color: #B08894; /* Cor mais escura no hover */
+    transform: translateY(-2px); /* Efeito sutil ao passar o mouse */
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: #D8A7B1;
+    color: white;
+}
